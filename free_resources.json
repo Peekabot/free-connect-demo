@@ -1,0 +1,68 @@
+{
+  "last_updated": "2026-07-06T12:00:00Z",
+  "resources": [
+    {
+      "id": 1,
+      "name": "JSONPlaceholder",
+      "url": "https://jsonplaceholder.typicode.com/",
+      "description": "Free fake REST API for testing & prototyping. Posts, comments, users, etc.",
+      "category": "API",
+      "connected": false,
+      "connected_at": null
+    },
+    {
+      "id": 2,
+      "name": "Reqres",
+      "url": "https://reqres.in/",
+      "description": "Simple REST API for testing. Login, register, users, colors.",
+      "category": "API",
+      "connected": false,
+      "connected_at": null
+    },
+    {
+      "id": 3,
+      "name": "HTTPBin",
+      "url": "https://httpbin.org/",
+      "description": "HTTP request & response service. Test your HTTP calls, inspect headers, etc.",
+      "category": "Tool",
+      "connected": false,
+      "connected_at": null
+    },
+    {
+      "id": 4,
+      "name": "Fake Store API",
+      "url": "https://fakestoreapi.com/",
+      "description": "Free e-commerce REST API with products, carts, users. Great for mock shops.",
+      "category": "API",
+      "connected": false,
+      "connected_at": null
+    },
+    {
+      "id": 5,
+      "name": "Public APIs (GitHub)",
+      "url": "https://github.com/public-apis/public-apis",
+      "description": "Massive curated list of free public APIs. The source of truth for free stuff to connect to.",
+      "category": "List",
+      "connected": false,
+      "connected_at": null
+    },
+    {
+      "id": 6,
+      "name": "Cat Facts API",
+      "url": "https://catfact.ninja/",
+      "description": "Get random cat facts. Simple, fun, free API.",
+      "category": "API",
+      "connected": false,
+      "connected_at": null
+    },
+    {
+      "id": 7,
+      "name": "Open-Meteo",
+      "url": "https://open-meteo.com/",
+      "description": "Free weather forecast API. No key needed, global coverage.",
+      "category": "API",
+      "connected": false,
+      "connected_at": null
+    }
+  ]
+}
